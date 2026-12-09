@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This package distributes builds of the Chromium project, which is licensed
-under the BSD 3-Clause License and includes third-party components under their
-respective licenses. The full Chromium license text and credits are bundled
-with each browser release. "Chromium" and "Google Chrome" are trademarks of
-Google LLC. ChromiumFish is an independent fork and is not affiliated with,
-sponsored by, or endorsed by Google LLC.
